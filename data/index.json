@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T08:49:28+00:00",
+ "updatedAt": "2026-12-04T09:42:38+00:00",
  "platforms": [
   {
    "id": "ktown4u",
@@ -57,6 +57,17 @@
      "hasSummary": true,
      "total": 9584,
      "members": 19
+    },
+    {
+     "eventNo": "44702446",
+     "title": "NCT WISH ",
+     "description": "Video Call Event",
+     "start": "2026-12-04 18:00:00.0",
+     "end": "2026-12-07 00:00:00.0",
+     "autofound": true,
+     "status": "upcoming",
+     "tracked": false,
+     "hasSummary": false
     },
     {
      "eventNo": "44701958",
