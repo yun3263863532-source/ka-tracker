@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T00:33:55+00:00",
+ "updatedAt": "2026-12-04T02:24:01+00:00",
  "platforms": [
   {
    "id": "ktown4u",
@@ -16,7 +16,7 @@
      "status": "live",
      "tracked": true,
      "hasSummary": false,
-     "total": 229670,
+     "total": 229669,
      "members": 56
     },
     {
@@ -57,6 +57,17 @@
      "hasSummary": true,
      "total": 9584,
      "members": 19
+    },
+    {
+     "eventNo": "44701958",
+     "title": "FanSignal Lip Balm",
+     "description": "Shopping Rewards",
+     "start": "2026-12-04 11:00:00.0",
+     "end": "2026-12-13 23:59:00.0",
+     "autofound": true,
+     "status": "upcoming",
+     "tracked": false,
+     "hasSummary": false
     }
    ]
   },
