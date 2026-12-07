@@ -1,24 +1,11 @@
 {
- "updatedAt": "2026-12-06T23:59:36+00:00",
+ "updatedAt": "2026-12-07T00:00:50+00:00",
  "platforms": [
   {
    "id": "ktown4u",
    "name": "Ktown4u",
    "supported": true,
    "events": [
-    {
-     "eventNo": "44702446",
-     "title": "NCT WISH ",
-     "description": "Video Call Event",
-     "start": "2026-12-04 18:00:00.0",
-     "end": "2026-12-07 00:00:00.0",
-     "autofound": true,
-     "status": "live",
-     "tracked": true,
-     "hasSummary": false,
-     "total": 226595,
-     "members": 30
-    },
     {
      "eventNo": "44701958",
      "title": "FanSignal Lip Balm",
@@ -83,6 +70,19 @@
      "hasSummary": true,
      "total": 9584,
      "members": 19
+    },
+    {
+     "eventNo": "44702446",
+     "title": "NCT WISH ",
+     "description": "Video Call Event",
+     "start": "2026-12-04 18:00:00.0",
+     "end": "2026-12-07 00:00:00.0",
+     "autofound": true,
+     "status": "ended",
+     "tracked": true,
+     "hasSummary": false,
+     "total": 226595,
+     "members": 30
     }
    ]
   },
