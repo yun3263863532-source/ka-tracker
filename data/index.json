@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T00:04:39+00:00",
+ "updatedAt": "2026-12-07T00:05:53+00:00",
  "platforms": [
   {
    "id": "ktown4u",
@@ -80,7 +80,7 @@
      "autofound": true,
      "status": "ended",
      "tracked": true,
-     "hasSummary": false,
+     "hasSummary": true,
      "total": 226595,
      "members": 30
     }
