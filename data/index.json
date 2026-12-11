@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T01:39:17+00:00",
+ "updatedAt": "2026-12-11T02:58:53+00:00",
  "platforms": [
   {
    "id": "ktown4u",
@@ -16,7 +16,7 @@
      "status": "live",
      "tracked": true,
      "hasSummary": false,
-     "total": 221588,
+     "total": 221589,
      "members": 61
     },
     {
@@ -29,7 +29,7 @@
      "status": "live",
      "tracked": true,
      "hasSummary": false,
-     "total": 229822,
+     "total": 229823,
      "members": 56
     },
     {
